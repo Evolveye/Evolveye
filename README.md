@@ -14,7 +14,7 @@ The blue eye in my profile picture is Evolveye, my digital avatar: a soul that r
   <br>`Rust`, `wgpu`
 - 🧹 **[eslint-config-eye](https://github.com/Evolveye/eslint)** – my code style as an npm package, with custom ESLint rules written for it.
   <br>`TypeScript`, `ESLint`
-- ⛏️ **[minecraft-plugins](https://github.com/Evolveye/minecraft-plugins)** – plugins behind the cactu.cc server, including satellite maps of the world and event reporting to the website.
+- ⛏️ **[minecraft-plugins](https://github.com/Evolveye/minecraft-plugins)** – plugins behind the cactu.cc server, including satellite maps of the world and event reporting to Discord via the backend.
   <br>`Kotlin`
 - 🎮 **[Game jams](https://github.com/Evolveye/Game_jams)** – an archive of small, playful experiments from the game jams I organise: quick ideas, most of them built in about 50 hours and kept the way they were on the deadline.
   <br>`JavaScript`, `TypeScript`
